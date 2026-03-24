@@ -27,6 +27,7 @@ Community-maintained and living. Contributions welcome.
 📝 **Contributing**: See [CONTRIBUTING.md](CONTRIBUTING.md) to share your techniques and experiences
 
 ## Table of Contents
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
 - [Requirements & Planning](#requirements--planning)
 - [UI & Prototyping](#ui--prototyping)
 - [Coding](#coding)
